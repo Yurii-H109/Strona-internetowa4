@@ -1,0 +1,82 @@
+* {
+    color: orange;
+}
+
+header img {
+    background-color: orange;
+    background: #2A7B9B;
+    width: 100vw;
+    height: 30vh;
+    background: linear-gradient(98deg, rgba(41, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+}
+
+div {
+    margin: 20px;
+}
+
+section {
+    margin-top: 20px;
+}
+
+.aaa {
+    width: 100%;
+    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.aaa div {
+    width: 400px;
+}
+
+.aaa img {
+    width: 400px;
+}
+
+.bbb {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.bbb {
+    width: 100%;
+}
+
+.bbb div {
+    width: 400px;
+}
+
+.bbb img {
+    width: 400px;
+    height: 400px;
+}
+
+footer img {
+    background-color: orange;
+    background: #2A7B9B;
+    width: 100vw;
+    height: 30vh;
+    background: linear-gradient(98deg, rgba(41, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    margin-top: 20px;
+}
